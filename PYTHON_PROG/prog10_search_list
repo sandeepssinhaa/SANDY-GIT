@@ -1,0 +1,22 @@
+# Approach 1: using loop
+mylist=[1,2,3,4,5,6,7,8,9]
+n=40
+flag=0
+for i in range(0, len(mylist)):
+    if (mylist[i]==n):
+        print("Element found in the list in position :",i)
+        flag=1
+        break
+if(flag==0):
+    print("Element not found in the list")
+
+# Approach 2: using in operators
+
+mylist=[1,2,3,4,5,6,7,8,9]
+
+ele=7
+
+if(ele in mylist):
+    print("Element found in the list")
+else:
+    print("Element NOT found in the list")
